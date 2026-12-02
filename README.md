@@ -19,7 +19,21 @@ Simulasi pengendalian banjir pada kolam retensi/embung menggunakan metode numeri
 | Week 9 |  |  |  |
 | Week 10 |  |  |  |
 | Week 11 |  |  |  |
+## 4.LATAR MASALAH
 
-## 4. DOCUMENTATION
+## 5.METODE YANG DIGUNAKAN
 
-## 5. KNOWN ISSUES
+## 6.CARA MENJALANKAN CODE
+
+## 7.RINGKASAN HASIL
+
+## 8.DOCUMENTATION
+
+## 9.KNOWN ISSUES
+
+## 10. REFRENSI
+Rochdian, Y.P., Arif, C., & Purwanto, M.Y.J. (2026). Perencanaan Penambahan Kolam Retensi Untuk Pencegahan Banjir di Kawasan Pemerintahan Kabupaten Serang. Jurnal Sosial dan Teknologi (SOSTECH), 6(2), 520-533.
+SNI 03-3424-1994, Tata Cara Perencanaan Drainase Permukaan Jalan.
+SNI 8456:2017, Tata Cara Perencanaan Teknis Kolam Retensi.
+Chapra, S.C. Applied Numerical Methods with MATLAB, 4th ed. (ODE, integrasi, interpolasi, akar persamaan).
+
