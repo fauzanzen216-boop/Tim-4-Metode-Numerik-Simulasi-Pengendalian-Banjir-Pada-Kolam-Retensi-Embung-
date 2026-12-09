@@ -6,6 +6,52 @@
 * **Group Number:**  - 4.
 
 Project Description: Simulasi numerik kolam retensi untuk satu kejadian hujan 25 tahunan. Program menghitung hujan rencana, volume limpasan, ukuran kolam, lalu menelusuri tinggi muka air dan debit keluar terhadap waktu untuk mengetahui berapa persen debit puncak banjir berkurang. Data dan angka acuan diambil dari jurnal kasus Kawasan Pemerintahan Kabupaten Serang.
+<p align="center"><b>METODE PENELITIAN</b></p>
+
+<p align="justify">
+&emsp;&emsp;&emsp;&emsp;Lokasi Penelitian ini berada di wilayah Kawasan Puspemkab Kabupaten Serang Kecamatan Ciruas dan Kragilan Tahun <b>2025.</b> Pada Kajian ini, data yang dibutuhkan adalah data curah hujan (mm) dan luasan area dilokasi Kawasan Puspemkab Serang. Menurut Chow, Maidment, dan Mays (1988), curah hujan merupakan parameter utama dalam analisis hidrologi yang berpengaruh langsung terhadap pembentukan aliran permukaan, debit banjir, dan ketersediaan sumber daya air. Besarnya curah hujan dipengaruhi oleh intensitas, durasi, frekuensi, dan distribusi spasial hujan. Data curah hujan di ambil dari data curah hujan stasiun curah hujan terdekat, yang dimiliki BMKG dan dilakukan beberapa tahap perhitungan.
+</p>
+
+<p align="left"><b>Tahap pertama :</b></p>
+
+<p align="justify">
+&emsp;&emsp;&emsp;&emsp;Mengumpulkan data curah hujan di Stasiun Pipitan. Dan menghitung parameter statistik. Dasar, yaitu rata – rata dan standar deviasi, dari data curah hujan maksimum tahunan, parameter ini digunakan untuk mengetahui nilai pusat data serta tingkat penyebaran data curah hujan terhadap nilai rata – ratanya.
+</p>
+
+<p align="left">Rata – rata curah hujan maksimum tahunan dihitung menggunakan persamaan :</p>
+
+
+<p align="left">
+Dimana :<br>
+X &emsp;&emsp;&emsp;&emsp;= Rata – Rata Curah hujan maksimum tahunan (mm)<br>
+X<sub>i</sub> &emsp;&emsp;&emsp;= Curah hujan Maksimum tahuna ke-I (mm)<br>
+n &emsp;&emsp;&emsp;&emsp;= Jumlah Tahun data pengamatan
+</p>
+
+<br>
+
+<p align="left">selanjutnya, standar deviasi dihitung menggunakan persamaan :</p>
+
+
+<p align="justify">
+&emsp;&emsp;&emsp;&emsp;Dimana S adalah standar Deviasi (mm) (X<sub>i</sub>-X) adalah selisih antara setiap data curah hujam maksimum tahunan dengan nila rata- rata , dan n adalah jumlah data. Standar deviasi menunjukan tingkat variasi atau penyebaran data terhadap nilai rata – rata.
+</p>
+
+<p align="left"><b>Tahap kedua :</b></p>
+
+<p align="justify">
+&emsp;&emsp;Mengitung besaran curah hujan kejadian ekstrem, menggunakan Metode Gumbel Type I. Chow, Maidment, dan Mays (1988) menyatakan bahwa metode Gumbel Tipe I banyak digunakan dalam analisis frekuensi hidrologi karena kesederhanaannya dan kemampuannya dalam memperkirakan besaran hujan rencana berdasarkan periode ulang tertentu. Metode ini sangat sesuai diterapkan pada data hujan maksimum tahunan dengan jumlah data yang terbatas namun konsisten.Metode Gumbel adalah metode analisis frekuensi untuk memperkirakan besarnya suatu kejadian ekstrem berdasarkan data historis. dengan rumus sebagai berikut :
+</p>
+
+
+<p align="left">
+Dimana :<br>
+Yt &emsp;&emsp;&emsp;&emsp;= Kejadian ekstrem (mm);<br>
+ln &emsp;&emsp;&emsp;&emsp;= Logaritma natural<br>
+T &emsp;&emsp;&emsp;&emsp;&nbsp;= Periode ulang (tahun)
+  
+  Perencanaan Penambahan Kolam Retensi Untuk Pencegahan Banjir di Kawasan Pemerintahan Kabupaten Serang
+
 
 ### Tabel 1. Curah Hujan Maximal PCH Pipitan
 
