@@ -20,6 +20,9 @@ Project Description: Simulasi numerik kolam retensi untuk satu kejadian hujan 25
 
 <p align="left">Rata – rata curah hujan maksimum tahunan dihitung menggunakan persamaan :</p>
 
+<p align="center">
+X = ΣX<sub>i</sub> / n &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; (1)
+</p>
 
 <p align="left">
 Dimana :<br>
@@ -32,23 +35,35 @@ n &emsp;&emsp;&emsp;&emsp;= Jumlah Tahun data pengamatan
 
 <p align="left">selanjutnya, standar deviasi dihitung menggunakan persamaan :</p>
 
+<table align="center">
+<tr>
+<td>S =</td>
+<td>√</td>
+<td align="center"><u>Σ(X<sub>i</sub> − X)<sup>2</sup></u><br>n − 1</td>
+<td>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;(2)</td>
+</tr>
+</table>
 
 <p align="justify">
-&emsp;&emsp;&emsp;&emsp;Dimana S adalah standar Deviasi (mm) (X<sub>i</sub>-X) adalah selisih antara setiap data curah hujam maksimum tahunan dengan nila rata- rata , dan n adalah jumlah data. Standar deviasi menunjukan tingkat variasi atau penyebaran data terhadap nilai rata – rata.
+&emsp;&emsp;&emsp;&emsp;Dimana S adalah standar Deviasi (mm) (X<sub>i</sub>-X) adalah selisih antara setiap data curah hujan maksimum tahunan dengan nilai rata- rata , dan n adalah jumlah data. Standar deviasi menunjukan tingkat variasi atau penyebaran data terhadap nilai rata – rata.
 </p>
 
 <p align="left"><b>Tahap kedua :</b></p>
 
 <p align="justify">
-&emsp;&emsp;Mengitung besaran curah hujan kejadian ekstrem, menggunakan Metode Gumbel Type I. Chow, Maidment, dan Mays (1988) menyatakan bahwa metode Gumbel Tipe I banyak digunakan dalam analisis frekuensi hidrologi karena kesederhanaannya dan kemampuannya dalam memperkirakan besaran hujan rencana berdasarkan periode ulang tertentu. Metode ini sangat sesuai diterapkan pada data hujan maksimum tahunan dengan jumlah data yang terbatas namun konsisten.Metode Gumbel adalah metode analisis frekuensi untuk memperkirakan besarnya suatu kejadian ekstrem berdasarkan data historis. dengan rumus sebagai berikut :
+&emsp;&emsp;Mengitung besaran curah hujan kejadian ekstrim, menggunakan Metode Gumbel Type I. Chow, Maidment, dan Mays (1988) menyatakan bahwa metode Gumbel Tipe I banyak digunakan dalam analisis frekuensi hidrologi karena kesederhanaannya dan kemampuannya dalam memperkirakan besaran hujan rencana berdasarkan periode ulang tertentu. Metode ini sangat sesuai diterapkan pada data hujan maksimum tahunan dengan jumlah data yang terbatas namun konsisten.Metode Gumbel adalah metode analisis frekuensi untuk memperkirakan besarnya suatu kejadian ekstrem berdasarkan data historis. dengan rumus sebagai berikut :
 </p>
 
+<p align="center">
+Y<sub>T</sub> = −ln [ −ln ( 1 − 1/T ) ] &emsp;&emsp;&emsp; (3)
+</p>
 
 <p align="left">
 Dimana :<br>
 Yt &emsp;&emsp;&emsp;&emsp;= Kejadian ekstrem (mm);<br>
-ln &emsp;&emsp;&emsp;&emsp;= Logaritma natural<br>
+ln &emsp;&emsp;&emsp;&emsp;&nbsp;= Logaritma natural<br>
 T &emsp;&emsp;&emsp;&emsp;&nbsp;= Periode ulang (tahun)
+</p>
   
   Perencanaan Penambahan Kolam Retensi Untuk Pencegahan Banjir di Kawasan Pemerintahan Kabupaten Serang
 
