@@ -15,14 +15,17 @@ Simulasi pengendalian banjir pada kolam retensi/embung menggunakan metode numeri
 
 | Week | Deskripsi Pekerjaan | PIC | Status |
 |---|---|---|---|
-| Week 8 | Menentukan metode hitung volume dan tinggi air kolam. interpolasi (data banjir), integrasi (volume), dan ODE (tinggi air) | All Members | In Progress |
-| Week 9 |  |  |  |
-| Week 10 |  |  |  |
-| Week 11 |  |  |  |
+| Week 8 | tentukan atau bangun data debit masuk terhadap waktu (hidrograf banjir) untuk satu kejadian hujan |FAUZAN ZEN  | In Progress |
+| Week 9 | Tentukan karakteristik kolam (hubungan luas/tampungan terhadap tinggi muka air, dan persamaan debit keluar) | AYLA SYIFA NUR ARSYA | In Progress  |
+| Week 10 | Bangun model neraca air kolam dan selesaikan secara numerik untuk memperoleh tinggi muka air dan debit keluar terhadap waktu. |DIMAS SENO PRIYANTO  |In Progress  |
+| Week 11 | Evaluasi seberapa besar kolam tersebut mereduksi debit puncak banjir. | AZKHA PUTRA ARDIANSYAH | In Progress |
 ## 4.LATAR MASALAH
-
+Kolam retensi atau embung digunakan untuk menampung sementara debit banjir dari suatu kawasan sehingga
+debit yang dialirkan ke hilir berkurang. Hubungan antara debit masuk, debit keluar, dan volume tampungan
+berubah terhadap waktu.
 ## 5.METODE YANG DIGUNAKAN
-
+Interpolasi data hidrograf, integrasi numerik (volume), persamaan diferensial biasa (neraca tampungan terhadap
+waktu).
 ## 6.CARA MENJALANKAN CODE
 
 ## 7.RINGKASAN HASIL
