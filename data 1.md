@@ -32,33 +32,23 @@ Kolam retensi menggunakan penampang berbentuk trapesium dengan keterangan:
 
 ### A. Lebar Permukaan Air
 
-\[
-B=b+2mh
-\]
+**B = b + 2 × m × h**
 
 ### B. Luas Penampang Trapesium
 
-\[
-A=\frac{(b+B)}{2}\times h
-\]
+**Luas = ½ × (a + b) × t**
 
 ### C. Volume Tampungan
 
-\[
-V=A\times L
-\]
+**V = A × L**
 
 Sehingga:
 
-\[
-V=L\left(bh+mh^2\right)
-\]
+**V = L × (b·h + m·h²)**
 
 ### D. Kapasitas Maksimum Kolam
 
-\[
-V_{maks}=L(bH+mH^2)
-\]
+**V<sub>maks</sub> = L × (b·H + m·H²)**
 
 ## 5. Contoh Perhitungan Manual
 
@@ -71,33 +61,21 @@ Diketahui:
 
 **Langkah 1. Menghitung lebar permukaan air**
 
-\[
-B=30+2(1,5)(1,5)
-\]
+B = 30 + 2 × 1,5 × 1,5
 
-\[
-B=34,5\ m
-\]
+**B = 34,5 m**
 
 **Langkah 2. Menghitung luas penampang**
 
-\[
-A=\frac{30+34,5}{2}\times1,5
-\]
+**A = (30 + 34,5) / 2 × 1,5 = 48,375 m²**
 
-\[
-A=48,375\ m^2
-\]
+**A = 48,375 m²**
 
 **Langkah 3. Menghitung volume tampungan**
 
-\[
-V=48,375\times100
-\]
+V = 48,375 × 100
 
-\[
-\boxed{V=4.837,5\ m^3}
-\]
+**V = 4.837,5 m³**
 
 ## 6. Hasil Perhitungan
 
