@@ -68,6 +68,29 @@ T &emsp;&emsp;&emsp;&emsp;&nbsp;= Periode ulang (tahun)
   Perencanaan Penambahan Kolam Retensi Untuk Pencegahan Banjir di Kawasan Pemerintahan Kabupaten Serang
 
 
+**Tahap ketiga :**
+
+Menghitung hujan rencana. Menurut Chow, Maidment, dan Mays (1988), curah hujan
+rencana merupakan nilai hujan yang ditetapkan berdasarkan probabilitas kejadian hujan
+ekstrem dengan periode ulang tertentu, yang digunakan untuk menjamin tingkat keamanan dan
+keandalan suatu perencanaan hidrologi. Nilai ini mencerminkan peluang terjadinya hujan
+ekstrem dalam kurun waktu tertentu. Hujan rencana adalah besarnya curah hujan maksimum
+yang diperkiran akan terjadi pada suatu periode ulang tertentu (tahun), yang digunakan dasar
+perencanaan bangunan dan sistem drainase. Untuk rumus Hujan Rencana Berikut :
+
+𝑋𝑇 = X + 𝐾 x 𝑆 ……,,……………………………………………………...………. (4)
+
+Dimana :
+
+Xt = Hujan rencana (mm)
+
+X = Rata – rata data hujan maksimum tahunan
+
+S = Simpangan baku (standar deviasi)
+
+K = Faktor frekunsi gumbel
+
+T = Periode ulang (tahun)
 ### Tabel 1. Curah Hujan Maximal PCH Pipitan
 
 | No. | Tahunan | Hujan Maximal (mm) | No. | Tahunan | Hujan Maximal (mm) |
