@@ -91,6 +91,42 @@ S = Simpangan baku (standar deviasi)
 K = Faktor frekunsi gumbel
 
 T = Periode ulang (tahun)
+
+**Tahap keempat :**
+
+Menghitung curah hujan menggunakan Pola Curah Hujan (PCH) sesuai dengan SNI
+Nomor 03-3424-1994. Metode ini mengubah curah hujan harian kedalam jam. Kejadian hujan
+yang terjadi di lapangan diasumsikan terjadi banjir selama 5 jam. Untuk menghitung intensitas
+hujan, PCH (Pola Curah Hujan) yang digunakan adalah PCH (Pola Curah Hujan) SNI Nomor
+03-3424-1994 Tentang pola hujan selama 5 jam, dengan data sebagai berikut:
+
+a. 1 jam = 0,4
+
+b. 2 jam = 0,32
+
+c. 3 jam = 0,16
+
+d. 4 jam = 0,08
+
+e. 5 Jam = 0,04.
+
+Menghitung intensitas curah hujan menggunakan Metode intensitas curah hujan dengan PCH
+SNI, dengan rumus sebagai berikut:
+
+𝐾𝑡⁡
+×𝑃
+𝐼𝑡 =
+𝑡 …..…………………………………………...…………………..……...… (5)
+Dimana :
+
+I = Intensitas hujan (mm/Jam)
+
+Kt = Koefisien PCH jam ke-t
+
+P = Hujan rencana 24 jam(mm)
+
+t = Durasi hujan (jam)
+
 ### Tabel 1. Curah Hujan Maximal PCH Pipitan
 
 | No. | Tahunan | Hujan Maximal (mm) | No. | Tahunan | Hujan Maximal (mm) |
