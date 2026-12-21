@@ -135,9 +135,8 @@ debit banjir rencana. Penentuan batas catchment area yang tepat sangat penting d
 perencanaan sistem drainase, kolam retensi, dan bangunan pengendali banjir lainnya. Untuk
 perhitungan kolam retensi mengunakan metode rasional, rumusnya sebagai berikut:
 
-𝑉 = 𝐶 × 𝐼 × 𝐴 × 𝑡…………………………………………………………………….. (6)
+𝑉 = 𝐶 × 𝐼 × 𝐴 × 𝑡…………………………………………………………………….. (6)Dimana:
 
-Dimana:
 V = Volume air (m3
 );
 Perencanaan Penambahan Kolam Retensi Untuk Pencegahan Banjir di Kawasan Pemerintahan
