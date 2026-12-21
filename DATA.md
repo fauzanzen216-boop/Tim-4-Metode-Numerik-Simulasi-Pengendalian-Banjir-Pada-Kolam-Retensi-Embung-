@@ -136,6 +136,7 @@ perencanaan sistem drainase, kolam retensi, dan bangunan pengendali banjir lainn
 perhitungan kolam retensi mengunakan metode rasional, rumusnya sebagai berikut:
 
 𝑉 = 𝐶 × 𝐼 × 𝐴 × 𝑡…………………………………………………………………….. (6)
+
 Dimana:
 V = Volume air (m3
 );
