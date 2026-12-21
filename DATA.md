@@ -127,26 +127,37 @@ P = Hujan rencana 24 jam(mm)
 
 t = Durasi hujan (jam)
 
-Tahap Kelima:
+### Tahap kelima:
 
-Menghitung Catchment Area, Menurut Suripin (2004), dalam konteks drainase
-perkotaan, catchment area adalah wilayah kontribusi limpasan yang menjadi dasar perhitungan
-debit banjir rencana. Penentuan batas catchment area yang tepat sangat penting dalam
-perencanaan sistem drainase, kolam retensi, dan bangunan pengendali banjir lainnya.
+Menghitung Catchment Area (CA). Menurut Suripin (2004), dalam konteks drainase perkotaan, Catchment Area merupakan wilayah yang memberikan kontribusi limpasan air hujan dan menjadi dasar dalam perhitungan debit banjir rencana. Penentuan luas Catchment Area sangat penting dalam perencanaan sistem drainase, kolam retensi, dan bangunan pengendali banjir lainnya.
 
-Untuk perhitungan kolam retensi mengunakan metode rasional, rumusnya sebagai berikut:
+Pada penelitian ini, luas Catchment Area diperoleh dari hasil pengukuran wilayah kawasan pemerintahan Kabupaten Serang dengan total luas sebesar 347,66 Ha atau 3.476.600 m². Untuk menghitung volume air limpasan yang masuk ke kolam retensi digunakan Metode Rasional, dengan rumus sebagai berikut:
 
-𝑉 = 𝐶 × 𝐼 × 𝐴 × 𝑡…………………………………………………………………….. (6)Dimana:
+**V = C × I × A × t** .................................................... (6)
 
-V = Volume air (m3
-);
-Perencanaan Penambahan Kolam Retensi Untuk Pencegahan Banjir di Kawasan Pemerintahan
-Kabupaten Serang
-524 Jurnal Sosial dan Teknologi (SOSTECH)
-C = Koefisien limpasan (menggunakan 0,75 ) kawasan perkantoran ;
-I = Intensitasn hujan (m’);
-A = Area / CA ;
-t = Durasi Hujam (jam)
+Dimana:
+
+V = Volume air (m³)
+
+C = Koefisien limpasan (menggunakan 0,75 untuk kawasan perkantoran)
+
+I = Intensitas hujan (m/jam)
+
+A = Luas Catchment Area (m²)
+
+t = Durasi hujan (jam)
+
+Untuk mempertimbangkan faktor keamanan dalam perencanaan kolam retensi, volume air hasil perhitungan ditambahkan sebesar 30%. Penambahan faktor keamanan ini bertujuan untuk mengantisipasi ketidakpastian hidrologi dan peningkatan volume limpasan air hujan.
+
+Rumus perhitungan volume air setelah penambahan faktor keamanan adalah:
+
+**V total = V × 1,30** ................................................ (7)
+
+Selanjutnya, untuk menentukan luas kolam retensi digunakan kedalaman kolam sebesar 3 meter dengan rumus:
+
+**Luas Kolam = V total / Kedalaman Kolam** ............ (8)
+
+Perhitungan dilakukan berdasarkan intensitas hujan periode ulang 25 tahun dengan durasi hujan selama 1 sampai 5 jam. Hasil perhitungan volume air dan luas kolam retensi digunakan sebagai dasar dalam menentukan kapasitas tampungan kolam untuk mengurangi risiko banjir di kawasan penelitian.
 
 ### Tabel 1. Curah Hujan Maximal PCH Pipitan
 
