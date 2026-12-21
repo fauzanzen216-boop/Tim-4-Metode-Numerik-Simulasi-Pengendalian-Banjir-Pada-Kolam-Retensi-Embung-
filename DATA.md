@@ -127,6 +127,25 @@ P = Hujan rencana 24 jam(mm)
 
 t = Durasi hujan (jam)
 
+Tahap Kelima:
+
+Menghitung Catchment Area, Menurut Suripin (2004), dalam konteks drainase
+perkotaan, catchment area adalah wilayah kontribusi limpasan yang menjadi dasar perhitungan
+debit banjir rencana. Penentuan batas catchment area yang tepat sangat penting dalam
+perencanaan sistem drainase, kolam retensi, dan bangunan pengendali banjir lainnya. Untuk
+perhitungan kolam retensi mengunakan metode rasional, rumusnya sebagai berikut:
+𝑉 = 𝐶 × 𝐼 × 𝐴 × 𝑡…………………………………………………………………….. (6)
+Dimana:
+V = Volume air (m3
+);
+Perencanaan Penambahan Kolam Retensi Untuk Pencegahan Banjir di Kawasan Pemerintahan
+Kabupaten Serang
+524 Jurnal Sosial dan Teknologi (SOSTECH)
+C = Koefisien limpasan (menggunakan 0,75 ) kawasan perkantoran ;
+I = Intensitasn hujan (m’);
+A = Area / CA ;
+t = Durasi Hujam (jam)
+
 ### Tabel 1. Curah Hujan Maximal PCH Pipitan
 
 | No. | Tahunan | Hujan Maximal (mm) | No. | Tahunan | Hujan Maximal (mm) |
