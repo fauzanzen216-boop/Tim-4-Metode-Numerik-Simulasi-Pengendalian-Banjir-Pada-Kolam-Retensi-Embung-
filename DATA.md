@@ -132,8 +132,9 @@ Tahap Kelima:
 Menghitung Catchment Area, Menurut Suripin (2004), dalam konteks drainase
 perkotaan, catchment area adalah wilayah kontribusi limpasan yang menjadi dasar perhitungan
 debit banjir rencana. Penentuan batas catchment area yang tepat sangat penting dalam
-perencanaan sistem drainase, kolam retensi, dan bangunan pengendali banjir lainnya. Untuk
-perhitungan kolam retensi mengunakan metode rasional, rumusnya sebagai berikut:
+perencanaan sistem drainase, kolam retensi, dan bangunan pengendali banjir lainnya.
+
+Untuk perhitungan kolam retensi mengunakan metode rasional, rumusnya sebagai berikut:
 
 𝑉 = 𝐶 × 𝐼 × 𝐴 × 𝑡…………………………………………………………………….. (6)Dimana:
 
