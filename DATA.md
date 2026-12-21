@@ -134,6 +134,7 @@ perkotaan, catchment area adalah wilayah kontribusi limpasan yang menjadi dasar 
 debit banjir rencana. Penentuan batas catchment area yang tepat sangat penting dalam
 perencanaan sistem drainase, kolam retensi, dan bangunan pengendali banjir lainnya. Untuk
 perhitungan kolam retensi mengunakan metode rasional, rumusnya sebagai berikut:
+
 𝑉 = 𝐶 × 𝐼 × 𝐴 × 𝑡…………………………………………………………………….. (6)
 Dimana:
 V = Volume air (m3
